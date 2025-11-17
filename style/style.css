@@ -1,0 +1,65 @@
+:root {
+	--piece-width: 100px;
+	--piece-height: 100px;
+	--size: 3;
+}
+
+* {
+	margin: 0;
+}
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+.main {
+	min-height: 100svh;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 2rem;
+}
+
+.gameContainer {
+	width: 100%;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	align-items: center;
+}
+.pieces {
+	min-width: 400px;
+	min-height: 300px;
+	background-color: #313131;
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+}
+
+.puzzle-piece {
+	width: var(--piece-width);
+	height: var(--piece-height);
+	background-size: 300px 300px;
+	cursor: grab;
+}
+
+.gameBoard {
+	width: calc(var(--piece-width) * var(--size));
+	height: calc(var(--piece-height) * var(--size));
+	background-color: #313131;
+	display: grid;
+	gap: 0;
+	grid-template-columns: repeat(var(--size), 1fr);
+	grid-template-rows: repeat(var(--size), 1fr);
+	.puzzle-piece {
+		width: calc(var(--piece-width));
+		height: calc(var(--piece-height));
+	}
+}
+
+.referImage {
+	max-width: 200px;
+	height: 100%;
+	object-fit: cover;
+}

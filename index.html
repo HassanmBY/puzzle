@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Puzzle</title>
+		<link rel="stylesheet" href="style/style.css" />
+		<script src="script/main.js" defer></script>
+	</head>
+	<body>
+		<main class="main">
+			<form method="get" class="form" id="form">
+				<label for="size">Size:</label>
+				<select name="size" id="size">
+					<option value="3">3x3</option>
+					<option value="5">5x5</option>
+					<option value="7">7x7</option>
+				</select>
+				<input type="file" id="file-input" />
+				<div id="message"></div>
+				<pre id="file-content"></pre>
+				<button id="startBtn">Start</button>
+			</form>
+			<div class="gameContainer">
+				<div class="pieces" id="pieces"></div>
+				<div class="gameBoard" id="gameBoard"></div>
+			</div>
+		</main>
+	</body>
+</html>
